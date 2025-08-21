@@ -1,0 +1,4 @@
+I read this whole document about the GitHub terminology and the functions of GitHub.
+A fork is a duplicated section of data that you can edit and it does not edit the current main file.
+A commit is a way to confirm your changes on a fork.
+A pull request is your submission to change the main file that your collaborators can review and see.
